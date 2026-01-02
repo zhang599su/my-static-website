@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML 语义化标签详解</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        h1, h2, h3 {
+            color: #333;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 10px;
+        }
+        h1 {
+            font-size: 2em;
+            margin-bottom: 0.5em;
+        }
+        h2 {
+            font-size: 1.5em;
+            margin-top: 1.5em;
+            margin-bottom: 0.5em;
+        }
+        h3 {
+            font-size: 1.2em;
+            margin-top: 1em;
+            margin-bottom: 0.3em;
+        }
+        p {
+            color: #666;
+            margin-bottom: 1em;
+        }
+        pre {
+            background-color: #f8f8f8;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            font-family: "Courier New", monospace;
+        }
+        code {
+            background-color: #f0f0f0;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-family: "Courier New", monospace;
+        }
+        .tag-example {
+            margin: 15px 0;
+            padding: 15px;
+            border: 1px solid #eee;
+            border-radius: 5px;
+        }
+        .tag-description {
+            margin-bottom: 10px;
+        }
+        .tag-usage {
+            font-style: italic;
+            color: #888;
+        }
+        .tag-note {
+            background-color: #fff3cd;
+            padding: 10px;
+            border-left: 4px solid #ffc107;
+            margin: 15px 0;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>HTML 语义化标签详解</h1>
+    <p>语义化标签是 HTML5 引入的重要特性，它们通过明确的标签名描述内容的含义，使页面结构更清晰、更易于理解和维护。本文件整理了常用的语义化标签及其使用方法。</p>
+
+    <h2>一、页面结构类标签</h2>
+    <p>这类标签用于定义网页的整体结构，帮助浏览器和开发者理解页面的布局和组织。</p>
+
+    <div class="tag-example">
+        <h3>&lt;header&gt;</h3>
+        <div class="tag-description">
+            <p>表示页面或某个区块的头部，通常包含网站标志、导航栏、搜索框等。</p>
+            <p class="tag-usage">使用场景：页面顶部、文章头部、侧边栏头部等。</p>
+        </div>
+        <pre><code>&lt;header class="site-header"&gt;
+  &lt;img src="logo.png" alt="网站标志"&gt;
+  &lt;nav&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="/"&gt;首页&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="/about"&gt;关于我们&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;</code></pre>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;nav&gt;</h3>
+        <div class="tag-description">
+            <p>专门用于表示导航链接的区域，帮助用户快速定位到网站的不同部分。</p>
+            <p class="tag-usage">使用场景：主导航栏、面包屑导航、侧边栏导航等。</p>
+        </div>
+        <pre><code>&lt;nav class="main-nav"&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="/home"&gt;首页&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="/products"&gt;产品中心&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="/contact"&gt;联系我们&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/nav&gt;</code></pre>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;main&gt;</h3>
+        <div class="tag-description">
+            <p>表示页面的主要内容区域，一个页面最好只包含一个 &lt;main&gt; 标签，对应页面的核心主题。</p>
+            <p class="tag-usage">使用场景：文章内容、产品列表、表单主体等。</p>
+        </div>
+        <pre><code>&lt;main&gt;
+  &lt;article&gt;
+    &lt;h1&gt;文章标题&lt;/h1&gt;
+    &lt;p&gt;文章正文内容...&lt;/p&gt;
+  &lt;/article&gt;
+&lt;/main&gt;</code></pre>
+        <div class="tag-note">
+            <strong>注意：</strong>&lt;main&gt; 不应包含页面的头部、导航栏、页脚等重复内容。
+        </div>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;footer&gt;</h3>
+        <div class="tag-description">
+            <p>表示页面或某个区块的页脚，通常包含版权信息、联系方式、友情链接等。</p>
+            <p class="tag-usage">使用场景：页面底部、文章底部、区块底部等。</p>
+        </div>
+        <pre><code>&lt;footer class="site-footer"&gt;
+  &lt;p&gt;&amp;copy; 2024 我的网站. 保留所有权利.&lt;/p&gt;
+  &lt;p&gt;联系我们：contact@example.com&lt;/p&gt;
+&lt;/footer&gt;</code></pre>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;section&gt;</h3>
+        <div class="tag-description">
+            <p>表示一个独立的章节或区块，通常有自己的标题，是一个通用的语义容器。</p>
+            <p class="tag-usage">使用场景：产品特点、常见问题、新闻列表等。</p>
+        </div>
+        <pre><code>&lt;section class="features"&gt;
+  &lt;h2&gt;我们的特点&lt;/h2&gt;
+  &lt;div class="feature-item"&gt;
+    &lt;h3&gt;特点1&lt;/h3&gt;
+    &lt;p&gt;特点描述...&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class="feature-item"&gt;
+    &lt;h3&gt;特点2&lt;/h3&gt;
+    &lt;p&gt;特点描述...&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre>
+        <div class="tag-note">
+            <strong>注意：</strong>当其他更具体的标签（如 &lt;article&gt;、&lt;nav&gt;）不适用时，再使用 &lt;section&gt;。
+        </div>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;article&gt;</h3>
+        <div class="tag-description">
+            <p>表示一篇独立完整的内容，可以被单独取出并分发，如博客文章、新闻报道等。</p>
+            <p class="tag-usage">使用场景：博客文章、新闻稿、论坛帖子等。</p>
+        </div>
+        <pre><code>&lt;article class="blog-post"&gt;
+  &lt;h2&gt;10个HTML语义化标签的使用技巧&lt;/h2&gt;
+  &lt;time datetime="2024-05-20"&gt;2024年5月20日&lt;/time&gt;
+  &lt;p&gt;文章内容...&lt;/p&gt;
+  &lt;footer&gt;
+    &lt;p&gt;作者：张三&lt;/p&gt;
+  &lt;/footer&gt;
+&lt;/article&gt;</code></pre>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;aside&gt;</h3>
+        <div class="tag-description">
+            <p>表示与主要内容相关但非核心的附属信息，通常表现为侧边栏、引用框、广告等。</p>
+            <p class="tag-usage">使用场景：作者简介、相关文章推荐、广告栏等。</p>
+        </div>
+        <pre><code>&lt;article&gt;
+  &lt;h2&gt;主文章标题&lt;/h2&gt;
+  &lt;p&gt;主文章内容...&lt;/p&gt;
+  &lt;aside class="author-bio"&gt;
+    &lt;h3&gt;关于作者&lt;/h3&gt;
+    &lt;p&gt;作者简介...&lt;/p&gt;
+  &lt;/aside&gt;
+&lt;/article&gt;</code></pre>
+    </div>
+
+    <h2>二、文本内容类标签</h2>
+    <p>这类标签用于为段落内的文本赋予特定的含义，帮助浏览器理解文本的重要性和类型。</p>
+
+    <div class="tag-example">
+        <h3>&lt;h1&gt; - &lt;h6&gt;</h3>
+        <div class="tag-description">
+            <p>表示标题层级，&lt;h1&gt; 是最高级别的标题（通常是页面主标题），&lt;h6&gt; 是最低级别。</p>
+            <p class="tag-usage">使用场景：页面主标题、文章标题、段落小标题等。</p>
+        </div>
+        <pre><code>&lt;h1&gt;页面主标题&lt;/h1&gt;
+&lt;h2&gt;章节标题&lt;/h2&gt;
+&lt;h3&gt;小节标题&lt;/h3&gt;
+&lt;h4&gt;子标题&lt;/h4&gt;
+&lt;h5&gt;次标题&lt;/h5&gt;
+&lt;h6&gt;最低级标题&lt;/h6&gt;</code></pre>
+        <div class="tag-note">
+            <strong>注意：</strong>标题层级应按顺序使用，不要跳过级别（如从 &lt;h1&gt; 直接到 &lt;h3&gt;）。
+        </div>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;p&gt;</h3>
+        <div class="tag-description">
+            <p>表示一个段落，是最基础也是最常用的文本标签。</p>
+            <p class="tag-usage">使用场景：任何连续的文本内容。</p>
+        </div>
+        <pre><code>&lt;p&gt;这是一个普通的段落。HTML 是网页开发的基础语言，
+语义化标签能让代码更清晰、更易于维护。&lt;/p&gt;</code></pre>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;strong&gt;</h3>
+        <div class="tag-description">
+            <p>表示文本内容的重要性，浏览器通常会将其加粗显示。</p>
+            <p class="tag-usage">使用场景：关键信息、警告文本、重要提示等。</p>
+        </div>
+        <pre><code>&lt;p&gt;请注意：&lt;strong&gt;本活动将在明天截止报名&lt;/strong&gt;，请尽快提交申请。&lt;/p&gt;</code></pre>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;em&gt;</h3>
+        <div class="tag-description">
+            <p>表示文本内容的强调，浏览器通常会将其倾斜显示，它表示的是一种语气上的强调。</p>
+            <p class="tag-usage">使用场景：需要突出的词语、引用中的重点等。</p>
+        </div>
+        <pre><code>&lt;p&gt;我&lt;em&gt;真的&lt;/em&gt;很喜欢语义化标签带来的清晰结构。&lt;/p&gt;</code></pre>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;blockquote&gt;</h3>
+        <div class="tag-description">
+            <p>表示一个长引用，通常会有缩进样式，cite 属性可指定引用来源。</p>
+            <p class="tag-usage">使用场景：引用书籍、文章、名人名言等。</p>
+        </div>
+        <pre><code>&lt;blockquote cite="https://example.com/famous-quote"&gt;
+  &lt;p&gt;这是一句非常著名的引言，它来自某个重要的人物或文献。&lt;/p&gt;
+&lt;/blockquote&gt;</code></pre>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;q&gt;</h3>
+        <div class="tag-description">
+            <p>表示一个短引用，浏览器通常会自动添加引号。</p>
+            <p class="tag-usage">使用场景：段落中的直接引用、对话内容等。</p>
+        </div>
+        <pre><code>&lt;p&gt;孔子说：&lt;q&gt;学而时习之，不亦说乎？&lt;/q&gt;&lt;/p&gt;</code></pre>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;code&gt;</h3>
+        <div class="tag-description">
+            <p>表示计算机代码，通常会使用等宽字体显示。</p>
+            <p class="tag-usage">使用场景：代码片段、命令行指令、变量名等。</p>
+        </div>
+        <pre><code>&lt;p&gt;你可以使用 &lt;code&gt;console.log()&lt;/code&gt; 来在浏览器控制台打印信息。&lt;/p&gt;</code></pre>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;kbd&gt;</h3>
+        <div class="tag-description">
+            <p>表示用户输入，通常指键盘按键。</p>
+            <p class="tag-usage">使用场景：快捷键说明、操作指南等。</p>
+        </div>
+        <pre><code>&lt;p&gt;请按 &lt;kbd&gt;Ctrl&lt;/kbd&gt; + &lt;kbd&gt;S&lt;/kbd&gt; 保存文件。&lt;/p&gt;</code></pre>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;time&gt;</h3>
+        <div class="tag-description">
+            <p>表示一个日期和/或时间，datetime 属性可以提供机器可读的格式。</p>
+            <p class="tag-usage">使用场景：文章发布时间、活动开始时间、倒计时等。</p>
+        </div>
+        <pre><code>&lt;p&gt;活动将在 &lt;time datetime="2024-06-01T19:00:00"&gt;6月1日晚上7点&lt;/time&gt; 开始。&lt;/p&gt;</code></pre>
+    </div>
+
+    <h2>三、媒体与嵌入类标签</h2>
+    <p>这类标签用于嵌入图片、视频、音频等媒体内容，或在页面中嵌入其他文档。</p>
+
+    <div class="tag-example">
+        <h3>&lt;picture&gt;</h3>
+        <div class="tag-description">
+            <p>为不同设备或屏幕尺寸提供自适应图片，配合 &lt;source&gt; 标签使用。</p>
+            <p class="tag-usage">使用场景：响应式图片、不同分辨率图片适配等。</p>
+        </div>
+        <pre><code>&lt;picture&gt;
+  &lt;source media="(min-width: 800px)" srcset="large.jpg"&gt;
+  &lt;source media="(min-width: 400px)" srcset="medium.jpg"&gt;
+  &lt;img src="small.jpg" alt="示例图片" loading="lazy"&gt;
+&lt;/picture&gt;</code></pre>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;figure&gt; 和 &lt;figcaption&gt;</h3>
+        <div class="tag-description">
+            <p>&lt;figure&gt; 用于包裹媒体内容（如图片、图表），&lt;figcaption&gt; 为其提供标题或说明。</p>
+            <p class="tag-usage">使用场景：带说明的图片、图表、代码示例等。</p>
+        </div>
+        <pre><code>&lt;figure&gt;
+  &lt;img src="team.jpg" alt="团队合影" loading="lazy"&gt;
+  &lt;figcaption&gt;2025年团队年度合影&lt;/figcaption&gt;
+&lt;/figure&gt;</code></pre>
+        <div class="tag-note">
+            <strong>注意：</strong>如果只是展示图片而不需要说明，直接使用 &lt;img&gt; 即可，不必使用 &lt;figure&gt;。
+        </div>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;video&gt;</h3>
+        <div class="tag-description">
+            <p>用于嵌入视频内容，支持多种视频格式，可通过 &lt;source&gt; 标签提供不同格式。</p>
+            <p class="tag-usage">使用场景：产品演示视频、教程视频、宣传视频等。</p>
+        </div>
+        <pre><code>&lt;video controls width="600" poster="video-cover.jpg"&gt;
+  &lt;source src="video.mp4" type="video/mp4"&gt;
+  &lt;source src="video.webm" type="video/webm"&gt;
+  您的浏览器不支持视频播放，请更新浏览器版本。
+&lt;/video&gt;</code></pre>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;audio&gt;</h3>
+        <div class="tag-description">
+            <p>用于嵌入音频内容，支持多种音频格式，可通过 &lt;source&gt; 标签提供不同格式。</p>
+            <p class="tag-usage">使用场景：音乐播放、语音导航、播客等。</p>
+        </div>
+        <pre><code>&lt;audio controls&gt;
+  &lt;source src="audio.mp3" type="audio/mpeg"&gt;
+  &lt;source src="audio.ogg" type="audio/ogg"&gt;
+  您的浏览器不支持音频播放，请更新浏览器版本。
+&lt;/audio&gt;</code></pre>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;iframe&gt;</h3>
+        <div class="tag-description">
+            <p>用于在当前页面中嵌入另一个 HTML 文档，可设置宽度、高度和边框等属性。</p>
+            <p class="tag-usage">使用场景：嵌入地图、视频播放器、第三方内容等。</p>
+        </div>
+        <pre><code>&lt;iframe 
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d..." 
+  width="600" 
+  height="450" 
+  style="border:0;" 
+  allowfullscreen="" 
+  loading="lazy" 
+  referrerpolicy="no-referrer-when-downgrade"&gt;
+&lt;/iframe&gt;</code></pre>
+    </div>
+
+    <h2>四、交互与表单类标签</h2>
+    <p>这类标签用于创建表单和交互元素，帮助用户与网站进行互动。</p>
+
+    <div class="tag-example">
+        <h3>&lt;form&gt;</h3>
+        <div class="tag-description">
+            <p>表示一个表单，用于收集用户输入并提交到服务器。</p>
+            <p class="tag-usage">使用场景：登录表单、注册表单、搜索表单、反馈表单等。</p>
+        </div>
+        <pre><code>&lt;form action="/submit" method="post"&gt;
+  &lt;label for="name"&gt;姓名：&lt;/label&gt;
+  &lt;input type="text" id="name" name="name" required&gt;
+  
+  &lt;label for="email"&gt;邮箱：&lt;/label&gt;
+  &lt;input type="email" id="email" name="email" required&gt;
+  
+  &lt;button type="submit"&gt;提交&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;label&gt;</h3>
+        <div class="tag-description">
+            <p>为表单元素定义标签，提升可访问性，点击标签可聚焦对应输入框。</p>
+            <p class="tag-usage">使用场景：所有表单元素的标签说明。</p>
+        </div>
+        <pre><code>&lt;label for="username"&gt;用户名：&lt;/label&gt;
+&lt;input type="text" id="username" name="username"&gt;</code></pre>
+        <div class="tag-note">
+            <strong>注意：</strong>label 的 for 属性值必须与对应输入框的 id 属性值相同。
+        </div>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;input&gt;</h3>
+        <div class="tag-description">
+            <p>表示用户输入字段，type 属性决定输入类型（文本、密码、复选框等）。</p>
+            <p class="tag-usage">使用场景：各种表单输入，如文本输入、密码输入、文件上传等。</p>
+        </div>
+        <pre><code>&lt;!-- 文本输入 --&gt;
+&lt;input type="text" name="username" placeholder="请输入用户名"&gt;
+
+&lt;!-- 密码输入 --&gt;
+&lt;input type="password" name="password" placeholder="请输入密码"&gt;
+
+&lt;!-- 复选框 --&gt;
+&lt;input type="checkbox" id="agree" name="agree"&gt;
+&lt;label for="agree"&gt;同意条款&lt;/label&gt;
+
+&lt;!-- 文件上传 --&gt;
+&lt;input type="file" name="avatar" accept="image/*"&gt;</code></pre>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;textarea&gt;</h3>
+        <div class="tag-description">
+            <p>表示多行文本输入框，适用于需要输入大量文本的场景。</p>
+            <p class="tag-usage">使用场景：评论输入、反馈内容、文章编辑等。</p>
+        </div>
+        <pre><code>&lt;label for="comment"&gt;评论：&lt;/label&gt;
+&lt;textarea id="comment" name="comment" rows="5" cols="30" placeholder="请输入评论内容"&gt;&lt;/textarea&gt;</code></pre>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;select&gt; 和 &lt;option&gt;</h3>
+        <div class="tag-description">
+            <p>&lt;select&gt; 表示下拉选择框，&lt;option&gt; 表示下拉选项。</p>
+            <p class="tag-usage">使用场景：从多个选项中选择一个或多个，如国家选择、性别选择等。</p>
+        </div>
+        <pre><code>&lt;label for="country"&gt;国家：&lt;/label&gt;
+&lt;select id="country" name="country"&gt;
+  &lt;option value="" selected disabled&gt;请选择国家&lt;/option&gt;
+  &lt;option value="cn"&gt;中国&lt;/option&gt;
+  &lt;option value="us"&gt;美国&lt;/option&gt;
+  &lt;option value="uk"&gt;英国&lt;/option&gt;
+&lt;/select&gt;</code></pre>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;button&gt;</h3>
+        <div class="tag-description">
+            <p>表示一个按钮，可用于提交表单、触发 JavaScript 事件等。</p>
+            <p class="tag-usage">使用场景：表单提交按钮、重置按钮、操作按钮等。</p>
+        </div>
+        <pre><code>&lt;!-- 提交按钮 --&gt;
+&lt;button type="submit"&gt;提交表单&lt;/button&gt;
+
+&lt;!-- 重置按钮 --&gt;
+&lt;button type="reset"&gt;重置内容&lt;/button&gt;
+
+&lt;!-- 普通按钮（触发JS事件） --&gt;
+&lt;button type="button" onclick="showMessage()"&gt;显示消息&lt;/button&gt;</code></pre>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;fieldset&gt; 和 &lt;legend&gt;</h3>
+        <div class="tag-description">
+            <p>&lt;fieldset&gt; 将表单相关元素分组，&lt;legend&gt; 为分组添加说明。</p>
+            <p class="tag-usage">使用场景：复杂表单的分组，如用户信息、支付详情等。</p>
+        </div>
+        <pre><code>&lt;fieldset&gt;
+  &lt;legend&gt;用户信息&lt;/legend&gt;
+  &lt;label for="name"&gt;姓名：&lt;/label&gt;
+  &lt;input type="text" id="name" name="name"&gt;
+  
+  &lt;label for="email"&gt;邮箱：&lt;/label&gt;
+  &lt;input type="email" id="email" name="email"&gt;
+&lt;/fieldset&gt;</code></pre>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;progress&gt;</h3>
+        <div class="tag-description">
+            <p>表示任务的完成进度，如文件上传、表单提交等。</p>
+            <p class="tag-usage">使用场景：上传进度条、下载进度、表单提交状态等。</p>
+        </div>
+        <pre><code>&lt;p&gt;文件上传进度：&lt;/p&gt;
+&lt;progress value="70" max="100"&gt;70%&lt;/progress&gt;</code></pre>
+    </div>
+
+    <h2>五、其他功能性标签</h2>
+    <p>这类标签用于定义页面元信息、链接外部资源或提供其他特殊功能。</p>
+
+    <div class="tag-example">
+        <h3>&lt;meta&gt;</h3>
+        <div class="tag-description">
+            <p>定义页面元数据，如字符集、关键词、视口设置等，通常位于 &lt;head&gt; 中。</p>
+            <p class="tag-usage">使用场景：设置页面字符编码、响应式视口、SEO 关键词等。</p>
+        </div>
+        <pre><code>&lt;meta charset="UTF-8"&gt;
+&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+&lt;meta name="keywords" content="HTML,语义化标签,网页开发"&gt;
+&lt;meta name="description" content="本文详细介绍了HTML语义化标签的使用方法"&gt;</code></pre>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;link&gt;</h3>
+        <div class="tag-description">
+            <p>链接外部资源，如样式表、图标、字体等，通常位于 &lt;head&gt; 中。</p>
+            <p class="tag-usage">使用场景：引入 CSS 样式表、设置网站图标、加载外部字体等。</p>
+        </div>
+        <pre><code>&lt;link rel="stylesheet" href="styles.css"&gt;
+&lt;link rel="icon" href="favicon.ico" type="image/x-icon"&gt;
+&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;
+&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;</link>
+&lt;link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet"></code></pre>
+    </div>
+
+    <div class="tag-example">
+        <h3>&lt;script&gt;</h3>
+        <div class="tag-description">
+            <p>用于嵌入或引用 JavaScript 代码，可实现页面交互和动态效果。</p>
+            <p class="tag-usage">使用场景：引入外部 JS 文件、编写内联 JS 代码等。</p>
+        </div>
+        <pre><code>&lt;!-- 引用外部JS文件 --&gt;
+&lt;script src="script.js" defer&gt;&lt;/script&gt;
+
+&lt;!-- 内联JS代码 --&gt;
+&lt;script&gt;
+  function showMessage() {
+    alert("Hello, World!");
+  }
+&lt;/script&gt;</code></pre>
+        <div class="tag-note">
+            <strong>注意：</strong>建议将 &lt;script&gt; 标签放在页面底部或使用 defer/async 属性，避免阻塞页面渲染。
+        </div>
+    </div>
+
+    <h2>六、语义化标签使用建议</h2>
+    <p>合理使用语义化标签能让你的 HTML 代码更清晰、更易于维护，同时提升网站的可访问性和 SEO 表现。</p>
+    
+    <ul>
+        <li><strong>选择合适的标签</strong>：根据内容的含义选择最贴切的标签，避免滥用 &lt;div&gt; 和 &lt;span&gt;。</li>
+        <li><strong>保持层级结构</strong>：标题层级应按顺序使用，页面结构应清晰有序。</li>
+        <li><strong>提升可访问性</strong>：使用 &lt;label&gt; 关联表单元素，为图片添加 alt 属性，确保语义化标签的正确使用。</li>
+        <li><strong>避免过度使用</strong>：语义化标签应服务于内容，不要为了使用标签而使用标签。</li>
+        <li><strong>兼容旧浏览器</strong>：对于不支持 HTML5 语义化标签的旧浏览器，可以通过 CSS 设置标签为块级元素。</li>
+    </ul>
+
+    <h2>总结</h2>
+    <p>HTML 语义化标签是网页开发的重要工具，它们不仅能让代码更具可读性和可维护性，还能提升网站的用户体验和搜索引擎排名。希望本文件能帮助你更好地理解和使用这些标签，构建出更优秀的网页。</p>
+</body>
+</html>

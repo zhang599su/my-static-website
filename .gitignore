@@ -1,0 +1,11 @@
+
+# 依赖目录
+node_modules/
+# 缓存文件
+*.log
+.DS_Store
+# 本地配置文件
+.env
+# 临时文件
+tmp/
+index.nginx-debian.html
